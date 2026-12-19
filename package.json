@@ -1,0 +1,53 @@
+{
+  "name": "eslint-plugin-rtsgo",
+  "version": "0.1.0",
+  "description": "ESLint v9 and oxlint rules for rtsgo (roblox-ts and native Luau output modes)",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    },
+    "./oxlint": {
+      "types": "./src/oxlint.d.ts",
+      "default": "./src/oxlint.mjs"
+    },
+    "./oxlint/recommended.json": "./oxlint/recommended.json",
+    "./oxlint/native.json": "./oxlint/native.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "oxlint",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@typescript-eslint/parser": ">=8.0.0",
+    "eslint": ">=9.0.0",
+    "typescript": ">=5.2.0"
+  },
+  "peerDependenciesMeta": {
+    "@typescript-eslint/parser": {
+      "optional": true
+    },
+    "eslint": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.48.0",
+    "eslint": "^9.39.1",
+    "oxlint": "^1.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
